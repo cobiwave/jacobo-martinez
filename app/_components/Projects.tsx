@@ -16,7 +16,7 @@ import sacredForceCover from "@/public/sacred-force.jpg";
 
 const projects = [
   {
-    title: "PASAJERO",
+    title: "PASAJERO STUDIO",
     year: "2026",
     url: "https://pasajero.studio",
     description:

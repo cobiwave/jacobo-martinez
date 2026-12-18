@@ -28,9 +28,13 @@ export function GridOverlay() {
     } catch {}
 
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key !== "g" || event.metaKey || event.ctrlKey || event.altKey) return;
+      if (event.key !== "g" || event.metaKey || event.ctrlKey || event.altKey)
+        return;
       const target = event.target as HTMLElement;
-      if (target.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName)) {
+      if (
+        target.isContentEditable ||
+        ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName)
+      ) {
         return;
       }
       setVisible(!root.hasAttribute("data-grid-overlay"));

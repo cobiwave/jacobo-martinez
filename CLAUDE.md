@@ -34,6 +34,7 @@ Static, minimalist single-page portfolio — everything renders at `/` (`app/pag
 Real copy is in place except Projects and the metadata description in `layout.tsx`, which are still lorem ipsum.
 
 **Animations:** GSAP (`gsap` + `@gsap/react`), used sparingly.
+
 - **Before writing or changing any GSAP code, load the matching GSAP skill(s)** (installed in `.claude/skills/`): `gsap-react` for any component work (always, since this is React), plus `gsap-core` (tweens, easing, `matchMedia`/reduced motion), `gsap-timeline` (sequencing), `gsap-plugins` (SplitText, Flip, etc.), `gsap-scrolltrigger` (scroll-driven), `gsap-performance` (jank/FPS), `gsap-utils` (`gsap.utils.*`) as relevant. Follow them over memory.
 - **Use the helpers in `app/_lib/motion.ts`** (they register `useGSAP`, ScrollTrigger and SplitText; don't re-register in components):
   - `useMotion(scopeRef, { full, reduced? })` instead of calling `useGSAP` directly. It wraps `gsap.matchMedia()` so `full` only runs without `prefers-reduced-motion`. `reduced` is only for extra setup under reduced motion.
@@ -48,6 +49,7 @@ Real copy is in place except Projects and the metadata description in `layout.ts
 **Styling:** plain CSS only (no Tailwind/Sass). Global tokens, reset and grid utilities in `app/globals.css`; one CSS Module per component, written with native CSS nesting (media queries nested inside each rule).
 
 **Grid system (mobile first):**
+
 - 4 columns (mobile) → 8 (tablet, `width >= 48em` = 768px) → 12 (desktop, `width >= 75em` = 1200px). Columns, gutter, margin and the type scale are CSS variables redefined per breakpoint in `globals.css`. Media queries use `em` because they ignore the html font-size.
 - `.container` — global page grid; every section/block root is a `.container`, and each child is positioned with explicit `grid-column` / `grid-row` per breakpoint in its module.
 - `.subgrid` — nested group that inherits parent columns (`grid-template-columns: subgrid`), full width by default.

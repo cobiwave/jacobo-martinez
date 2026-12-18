@@ -13,7 +13,11 @@
     inset-block-end: 1.2rem;
     inset-inline-end: 1.2rem;
     padding: 0.4rem 0.8rem;
-    font: 500 1.1rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+    font:
+      500 1.1rem/1.4 ui-monospace,
+      SFMono-Regular,
+      Menlo,
+      monospace;
     color: #fff;
     background: rgb(230 0 80 / 0.85);
 

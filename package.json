@@ -9,6 +9,9 @@
     "lint": "eslint",
     "prepare": "simple-git-hooks"
   },
+  "engines": {
+    "node": "24.24.0"
+  },
   "dependencies": {
     "@gsap/react": "^2.1.2",
     "clsx": "2.1.1",

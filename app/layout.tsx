@@ -11,7 +11,9 @@ import "./globals.css";
 */
 const GridOverlay =
   process.env.NODE_ENV === "development"
-    ? dynamic(() => import("./_components/GridOverlay").then((m) => m.GridOverlay))
+    ? dynamic(() =>
+        import("./_components/GridOverlay").then((m) => m.GridOverlay),
+      )
     : () => null;
 
 export const metadata: Metadata = {

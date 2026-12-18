@@ -13,7 +13,6 @@ import { SectionHeading } from "./SectionHeading";
 import styles from "./Projects.module.css";
 import pasajeroCover from "@/public/pasajero.studio_.jpg";
 import sacredForceCover from "@/public/sacred-force.jpg";
-import aiVisibilityCover from "@/public/ai-visibility.jpg";
 
 const projects = [
   {
@@ -38,18 +37,6 @@ const projects = [
     image: {
       src: sacredForceCover,
       alt: "Sacred Force Tattoo website homepage",
-    },
-  },
-  {
-    title: "AI VISIBILITY POC",
-    year: "2026",
-    url: "https://github.com/cobiwave/ai-visibility-dashboard",
-    description:
-      "Dashboard concept for Answer Engine Optimization: tracking how often a brand is mentioned, ranked and cited in answers from ChatGPT, Perplexity, Gemini and Google's AI Overviews. A deep dive into modern Next.js rendering, with static shells, partial prerendering and on-demand revalidation, plus React Query, a bilingual UI and a hand-built SVG chart.",
-    tags: ["Next.js", "TanStack Query", "Design & Development"],
-    image: {
-      src: aiVisibilityCover,
-      alt: "AI Visibility Dashboard homepage",
     },
   },
 ] satisfies {

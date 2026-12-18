@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
+import { SmoothScroll } from "./_components/SmoothScroll";
 import { neueHaasDisplay } from "./fonts/neue-haas-display";
 import "./globals.css";
 
@@ -10,7 +11,9 @@ import "./globals.css";
 */
 const GridOverlay =
   process.env.NODE_ENV === "development"
-    ? dynamic(() => import("./_components/GridOverlay").then((m) => m.GridOverlay))
+    ? dynamic(() =>
+        import("./_components/GridOverlay").then((m) => m.GridOverlay),
+      )
     : () => null;
 
 export const metadata: Metadata = {
@@ -26,6 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <noscript>
           <style>{"[data-reveal] { visibility: visible !important; }"}</style>
         </noscript>
+        <SmoothScroll />
         {children}
         <GridOverlay />
       </body>
